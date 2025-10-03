@@ -1,0 +1,3 @@
+1. Understand and apply core backend concepts such as APIs, databases, and authentication.  
+2. Gain hands-on experience with Node.js and Express for building scalable web applications.  
+3. Learn to design efficient database schemas and optimize queries for performance.  
